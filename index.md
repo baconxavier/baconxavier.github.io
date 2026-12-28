@@ -4,7 +4,9 @@ Postdoctoral reasearcher in Applied Mathematics at <a href="https://centreborell
 
 ## Research Interest
 
-Optimal Transport, Complex Systems, Statistics, Calculus of variations/Optimization and many others.
+Most of my research interests in mathematics share two commons themes: optimisation and spatiality. These include Optimal Transport, Complex Systems, Spatial Interaction Models, convex and non-convex Optimization.
+
+It gave me the opportunity to work at the interface of mathematics and other fields, including healthcare accessibility, Art History, Economics, Archaeology, voting analysis
 
 ## Talks
 
