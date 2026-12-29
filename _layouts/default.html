@@ -101,5 +101,26 @@
         </script>
     {% endif %}
 </body>
+
+<script>
+// Transforme les encadrés Obsidian « > [!note] Titre » en vrais encadrés.
+document.querySelectorAll("blockquote").forEach(function (bq) {
+  var p = bq.querySelector("p");
+  if (!p) return;
+  var m = p.innerHTML.match(/^\s*\[!\s*([^\]]+?)\s*\][+-]?[ \t]*([^\n<]*)(?:\n|<br\s*\/?>)?/);
+  if (!m) return;
+  var brut = m[1];
+  var type = brut.split(/\s+/)[0].toLowerCase();
+  var titre = m[2].trim() || (brut.indexOf(" ") > -1 ? brut : type.charAt(0).toUpperCase() + type.slice(1));
+  p.innerHTML = p.innerHTML.slice(m[0].length).replace(/\n/g, "<br>");
+  if (!p.textContent.trim()) p.remove();
+  var t = document.createElement("div");
+  t.className = "callout-titre";
+  t.innerHTML = titre;
+  bq.insertBefore(t, bq.firstChild);
+  bq.classList.add("callout", "callout-" + type);
+});
+</script>
+
 <footer>
 </footer>
