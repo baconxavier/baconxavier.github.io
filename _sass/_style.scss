@@ -129,3 +129,13 @@ hr {
 
 @import "typography";
 @import "tables";
+
+/* Encadrés Obsidian (> [!note]) */
+.content blockquote.callout { font-style: normal; border: 1px solid #ccc; border-left: 4px solid #555; background: #f7f7f7; padding: 6px 12px; }
+.callout-titre { font-weight: bold; margin-bottom: 4px; }
+.callout p { margin: 0; }
+.callout-note, .callout-info { border-left-color: #00e !important; }
+.callout-tip, .callout-success, .callout-exercice { border-left-color: #080 !important; }
+.callout-warning, .callout-caution, .callout-attention { border-left-color: #c60 !important; }
+.callout-danger, .callout-error { border-left-color: #c00 !important; }
+
